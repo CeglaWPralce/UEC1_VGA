@@ -1,0 +1,67 @@
+*** Start analyzing build configuration ***
+INFO: Auto-config - Scanning: /student/wkokosinski/UEC2/UEC1_VGA
+INFO: Auto-config - VLOG: /student/wkokosinski/UEC2/UEC1_VGA
+INFO: Auto-config - Wrote:
+    .dvt/default.build.auto.1
+*** List of included argument files ***
+    Build configuration file:  /student/wkokosinski/UEC2/UEC1_VGA/.dvt/default.build
+    -f /home/student/wkokosinski/UEC2/UEC1_VGA/.dvt/default.build.auto.1
+*** List of invocations ***
+Invocation #1 +dvt_init+dvt in /home/student/wkokosinski/UEC2/UEC1_VGA/.dvt/default.build.auto.1 at line 9
+*** Done analyzing build configuration [966 ms] ***
+*** Start SystemVerilog build ***
+*** Invocation #1***
+Loading (1) /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_pkg.sv ...
+Done /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_pkg.sv [128 ms, 29 lines, SystemVerilog_2012] ...
+Loading (2) /student/wkokosinski/UEC2/UEC1_VGA/sim/vga_timing/vga_timing_test.sv ...
+Done /student/wkokosinski/UEC2/UEC1_VGA/sim/vga_timing/vga_timing_test.sv [26 ms, 129 lines, SystemVerilog_2012] ...
+Loading (3) /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv ...
+Done /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [3 ms, 34 lines, SystemVerilog_2012] ...
+Loading (4) /student/wkokosinski/UEC2/UEC1_VGA/rtl/counter.sv ...
+Done /student/wkokosinski/UEC2/UEC1_VGA/rtl/counter.sv [2 ms, 40 lines, SystemVerilog_2012] ...
+*** Done invocation #1 [39 ms] ***
+*** Total number of lines [232] ***
+Performing post full build actions ...
+Performing post full build step 1 (SRI) [0 ms] ...
+Performing post full build step 2 (RI) [2 ms] ...
+Performing post full build step 3 (RCP) [0 ms] ...
+*** Done SystemVerilog build [198 ms] ***
+*** Start mixed mode extension build ***
+Performing mixed post full build step (VLOG - RI) [1 ms] ...
+*** Warning: UNSPECIFIED_TOP: Please specify a -top module/entity/configuration in the project build file
+*** Top design candidates: work.vga_timing_test
+Performing mixed post full build step (MIXED - ELAB) [291 ms] ...
+Performing mixed post full build step (MIXED - UNEL) [52 ms] ...
+*** Warning: UNELABORATED_MODULE: Module 'work.vga_timing' is not elaborated
+    at line 1 in /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [compile index 3]
+Performing mixed post full build step (VLOG - RD) [0 ms] ...
+Performing mixed post full build step (VLOG - FSC) [51 ms] ...
+Performing mixed post full build step (VLOG - EV) [51 ms] ...
+Performing mixed post full build step (VLOG - ELPC) [53 ms] ...
+Performing mixed post full build step (VLOG - US) [51 ms] ...
+*** Warning: SIGNAL_NEVER_USED: Signal 'vcount' is never used
+    at line 6 in /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [compile index 3]
+*** Warning: SIGNAL_NEVER_USED: Signal 'vsync' is never used
+    at line 7 in /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [compile index 3]
+*** Warning: SIGNAL_NEVER_USED: Signal 'vblnk' is never used
+    at line 8 in /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [compile index 3]
+*** Warning: SIGNAL_NEVER_USED: Signal 'hcount' is never used
+    at line 9 in /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [compile index 3]
+*** Warning: SIGNAL_NEVER_USED: Signal 'hsync' is never used
+    at line 10 in /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [compile index 3]
+*** Warning: SIGNAL_NEVER_USED: Signal 'hblnk' is never used
+    at line 11 in /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [compile index 3]
+*** Warning: SIGNAL_NEVER_USED: Signal 'vcount_nxt' is never used
+    at line 16 in /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [compile index 3]
+*** Warning: SIGNAL_NEVER_USED: Signal 'hcount_nxt' is never used
+    at line 16 in /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [compile index 3]
+*** Warning: SIGNAL_NEVER_USED: Signal 'vsync_nxt' is never used
+    at line 17 in /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [compile index 3]
+*** Warning: SIGNAL_NEVER_USED: Signal 'vblnk_nxt' is never used
+    at line 17 in /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [compile index 3]
+*** Warning: SIGNAL_NEVER_USED: Signal 'hsync_nxt' is never used
+    at line 17 in /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [compile index 3]
+*** Warning: SIGNAL_NEVER_USED: Signal 'hblnk_nxt' is never used
+    at line 17 in /student/wkokosinski/UEC2/UEC1_VGA/rtl/vga_timing.sv [compile index 3]
+*** Done mixed mode extension build [558 ms] ***
+*** Total build time [1s.800ms] ***

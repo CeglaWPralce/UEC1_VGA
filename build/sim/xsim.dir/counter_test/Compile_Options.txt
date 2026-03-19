@@ -1,0 +1,1 @@
+"work.counter_test" -snapshot "counter_test" -prj "/student/wkokosinski/code/UEC1_VGA/sim/counter/counter.prj" -timescale "1ns/1ps" -debug "typical" 
